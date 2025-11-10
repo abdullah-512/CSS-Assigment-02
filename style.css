@@ -1,0 +1,34 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hello >h1 {
+    color: orangered;
+    text-shadow: 2px 2px 3px rgb(0, 0, 0);
+}
+
+p::first-letter{
+    color: rgb(255, 102, 0);
+    font-size: 30px;
+}
+
+.hello >a {
+    color: red;
+    text-decoration: none;
+}
+
+.hello >a:hover{
+    color: blueviolet;
+    text-decoration: underline  ;
+}
+
+p::first-line{
+    font-style: italic;
+    color: darkgrey;
+}
+
+.footer{
+    text-align: center;
+    font-style: italic;
+    text-transform: capitalize;
+}
